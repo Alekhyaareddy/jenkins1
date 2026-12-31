@@ -10,7 +10,7 @@ pipeline{
             stage('test')
             {
                 steps{
-                    echo 'testing this '
+                    echo 'testing thistt '
                 }
             }
         }
